@@ -31,7 +31,7 @@ let package = Package(
         .binaryTarget(
             name: "Navigine",
             url: "https://github.com/Navigine/Indoor-Navigation-iOS-Mobile-SDK-2.0-Flutter/releases/download/v.2.31.0/Navigine.xcframework.zip",
-            checksum: "CHECKSUM_PLACEHOLDER"
+            checksum: "d30d9e1b4aa97c06abc35100811ae85da6d483cbf042898314e8fc14c903e3fa"
         ),
         .target(
             name: "NavigineDependencies",
